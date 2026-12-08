@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>赛博博物馆 · 每日馆藏推荐</title>
+    <link>https://covid-19godie.github.io/cyber-museum-rss</link>
+    <description>每日精选去重馆藏档案</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 08 Dec 2026 21:45:09 +0800</lastBuildDate>
+    <atom:link href="https://covid-19godie.github.io/cyber-museum-rss/rss/exhibits.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日馆藏档案 · 2026-12-08</title>
+      <link>https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-08.html</link>
+      <guid isPermaLink="true">https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 21:45:09 +0800</pubDate>
+      <category>每日馆藏</category>
+      <description>今日收录：英国科学博物馆计算器物：Ebony octant on pillar stand with artificial horizon.、英国科学博物馆计算器物：Gyroscope with accessories for experiments.、英国科学博物馆航空航天档案：Dickinson's pattern airspeed indicator </description>
+      <content:encoded>&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Ebony octant on pillar stand with artificial horizon.&lt;/h3&gt;
+&lt;p class="meta"&gt;1750-1760 · aerospace&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://coimages.sciencemuseumgroup.org.uk/338/847/large_thumbnail_smg00032757.jpg" alt="英国科学博物馆计算器物：Ebony octant on pillar stand with artificial horizon." loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;**展品导读：英国科学博物馆计算器物 - 乌木八分仪**
+
+该乌木八分仪，于1750年至1760年间 제작，为英国早期航海仪器发展的一个重要实例。仪器主体采用乌木，并配以柱状支架和人工水平仪，用于测量仰角。八分仪的结构包含一系列齿轮和杠杆，通过精确的机械运动实现角度测量。其设计旨在辅助航海士在海上确定船只的纬度，并在当时对天文观测和地理测绘具有重要意义。该仪器体现了18世纪英国精密仪器制造技术的水平，是近代航空航天领域早期测量工具的代表。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Gyroscope with accessories for experiments.&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 or before · aerospace&lt;/p&gt;
+&lt;p&gt;&lt;img src="http://192.168.9.130:8781/images/smg-co59158.jpg" alt="英国科学博物馆计算器物：Gyroscope with accessories for experiments." loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;**展品导读：陀螺仪实验套装**
+
+本件19世纪末的陀螺仪及相关配件，由英国科学博物馆集团收藏。该装置于1880年或之前制造，属于航空航天领域。陀螺仪利用旋转惯性力来保持方向稳定，是早期航空器导航的关键技术。此物配备了用于实验的各种工具，包括指示器和校准装置。其设计体现了当时对惯性测量技术的研究兴趣，为后续的航空仪表和导航系统发展奠定了基础。该装置的制作工艺和结构反映了19世纪末的精密仪器制造水平。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;英国科学博物馆航空航天档案：Dickinson&amp;#x27;s pattern airspeed indicator made by Joseph Casartelli&lt;/h3&gt;
+&lt;p class="meta"&gt;circa 1860 · aerospace&lt;/p&gt;
+&lt;p&gt;&lt;img src="http://192.168.9.130:8781/images/smg-co8407793.jpg" alt="英国科学博物馆航空航天档案：Dickinson&amp;#x27;s pattern airspeed indicator made by Joseph Casartelli" loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;**展品导读：迪金森式座速指示器（Joseph Casartelli 制作）**
+
+该卡片记录了约1860年由意大利工程师 Joseph Casartelli 制作的迪金森式座速指示器。该仪器基于英国工程师 Charles Dickinson 设计的原理，用于测量飞机在飞行中的座速。迪金森式座速指示器采用机械式陀螺仪和齿轮传动系统，通过测量陀螺仪旋转速度来推算座速。此仪器是早期航空测量技术的重要代表，反映了19世纪末期航空航天领域对精确座速测量需求的探索。该仪器现存于英国科学博物馆集团，作为其开放馆藏的一部分展示。&lt;/p&gt;
+&lt;/article&gt;</content:encoded>
+      <enclosure url="https://coimages.sciencemuseumgroup.org.uk/338/847/large_thumbnail_smg00032757.jpg" length="0" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>

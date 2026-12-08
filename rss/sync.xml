@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>赛博博物馆 · 同步与 GitHub 日志</title>
+    <link>https://covid-19godie.github.io/cyber-museum-rss</link>
+    <description>Mac mini 04:00 同步与索引状态</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Tue, 08 Dec 2026 21:45:09 +0800</lastBuildDate>
+    <atom:link href="https://covid-19godie.github.io/cyber-museum-rss/rss/sync.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>馆藏与 GitHub 同步日志 · 2026-12-08</title>
+      <link>https://covid-19godie.github.io/cyber-museum-rss/posts/sync-2026-12-08.html</link>
+      <guid isPermaLink="true">https://covid-19godie.github.io/cyber-museum-rss/posts/sync-2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 21:45:09 +0800</pubDate>
+      <category>同步日志</category>
+      <description>索引文档总数：22409</description>
+      <content:encoded>&lt;h2&gt;索引统计&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;code&gt;total&lt;/code&gt;: 22409&lt;/li&gt;&lt;li&gt;&lt;code&gt;vectors&lt;/code&gt;: 0&lt;/li&gt;&lt;li&gt;&lt;code&gt;by_source&lt;/code&gt;: {'qwen_ops_db': 22409}&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;Mac mini 04:00 同步状态&lt;/h2&gt;
+&lt;pre&gt;{
+  &amp;quot;timestamp&amp;quot;: &amp;quot;2026-12-08T16:53:11&amp;quot;,
+  &amp;quot;ok&amp;quot;: true,
+  &amp;quot;pull&amp;quot;: [
+    {
+      &amp;quot;repo&amp;quot;: &amp;quot;/Users/zmg/cyber-museum&amp;quot;,
+      &amp;quot;branch&amp;quot;: &amp;quot;main&amp;quot;,
+      &amp;quot;head&amp;quot;: &amp;quot;565a06d&amp;quot;,
+      &amp;quot;stashed&amp;quot;: &amp;quot;False&amp;quot;
+    }
+  ],
+  &amp;quot;push&amp;quot;: [],
+  &amp;quot;rag&amp;quot;: {
+    &amp;quot;reload&amp;quot;: &amp;quot;skipped (:8000 offline)&amp;quot;
+  },
+  &amp;quot;error&amp;quot;: null
+}&lt;/pre&gt;</content:encoded>
+    </item>
+  </channel>
+</rss>
