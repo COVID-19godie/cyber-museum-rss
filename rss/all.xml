@@ -1,38 +1,91 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtd/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>赛博博物馆 · 全部更新</title>
     <link>https://covid-19godie.github.io/cyber-museum-rss</link>
-    <description>赛博博物馆每日报道、策展、馆藏与同步聚合</description>
+    <description>赛博博物馆每日报道、策展、馆藏、周刊与同步聚合</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:47:25 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:09:09 +0800</lastBuildDate>
+    <itunes:author>赛博博物馆</itunes:author>
+    <itunes:summary>赛博博物馆每日报道、策展、馆藏、周刊与同步聚合</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
     <atom:link href="https://covid-19godie.github.io/cyber-museum-rss/rss/all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每周精选 · 便携电子与个人计算黎明 (2026-W50)</title>
+      <link>https://covid-19godie.github.io/cyber-museum-rss/posts/weekly-2026-W50.html</link>
+      <guid isPermaLink="true">https://covid-19godie.github.io/cyber-museum-rss/posts/weekly-2026-W50.html</guid>
+      <pubDate>Tue, 08 Dec 2026 23:02:27 +0800</pubDate>
+      <category>每周精选</category>
+      <description>本期主题：便携电子与个人计算黎明（共 6 件馆藏）</description>
+      <content:encoded>&lt;h2&gt;策展脉络&lt;/h2&gt;
+&lt;p&gt;二十世纪八十年代，计算设备经历了从机构机房向个人桌面的迁移。微处理器压缩了运算体积，输入、显示与供电模块随之走向标准化。早期个人计算机多以键盘为物理中心，逐步将主板与存储纳入其中；随后，分离的显示终端与主机进一步合流，催生出脱离固定空间的便携形态。本专题借六件馆藏器物，梳理这一从模块化桌面走向一体化便携的技术线索。&lt;/p&gt;
+&lt;h2&gt;器物对照&lt;/h2&gt;
+&lt;p&gt;在桌面格局确立之初，FDS计算机键盘与电源适配器（1982—1992）提供了基础的信号输入与低压直流供电。雅达利个人计算机（配键盘与显示器）以主机、键盘与阴极射线管显示器的分体组合，呈现了微处理器进入家庭的早期形态。&lt;/p&gt;
+&lt;p&gt;此后，键盘一体机成为过渡主流。1984年的Amstrad CPC 464将主机、键盘与磁带机合二为一；1985年的雅达利520ST在楔形键盘下集成十六位处理器与MIDI接口，拓展了图形界面与数字音频应用；Amstrad PC1640键盘则体现了个人计算向兼容机标准的演进。至1988年，个人便携式计算机将运算核心、键盘与显示单元集成于紧凑机身，摆脱了对固定桌面的依赖，确立了随身计算的硬件雏形。&lt;/p&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;早期计算机：Atari personal computer with keyboard and monitor&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 · computing&lt;/p&gt;
+&lt;p&gt;这件藏于英国科学博物馆集团的雅达利个人计算机，由主机、键盘与阴极射线管显示器构成。在二十世纪七十年代末至八十年代的家用计算浪潮中，雅达利依托微处理器与专用图形芯片，将原本属于大型机构的运算能力压缩至桌面尺度。标准化的键盘输入与即时视觉反馈，降低了人机交互的门槛。它记录了个人计算机从专业工具向家庭娱乐及日常媒介演进的关键阶段。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;早期计算机：Atari 520ST computer keyboard&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 · computing&lt;/p&gt;
+&lt;p&gt;这件展品为雅达利520ST个人计算机的键盘主机，收录于英国科学博物馆集团馆藏。该机型于1985年面世，采用紧凑的楔形一体式设计，将摩托罗拉68000微处理器、512KB内存及主板直接集成于全尺寸键盘之下。机身内置标准MIDI接口，使其迅速进入早期电子音乐制作领域。它以相对低廉的成本普及了图形用户界面与十六位计算架构，在个人计算机与数字音频演进史上留下清晰印记。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;早期计算机：Amstrad PC1640 computer keyboard&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 · computing&lt;/p&gt;
+&lt;p&gt;收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Amstrad PC1640 computer keyboard」（1880），呈现近代科学与计算/医学仪器的关键演进。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;早期计算机：Personal portable computer&lt;/h3&gt;
+&lt;p class="meta"&gt;1988 · computing&lt;/p&gt;
+&lt;p&gt;这件藏于英国科学博物馆集团的个人便携式计算机，制造于1988年。二十世纪八十年代末，个人计算设备正经历从桌面固定终端向移动形态的转型。该机型将运算核心、输入键盘与显示单元高度集成于紧凑的便携机身内，减少了对固定工作空间的依赖。在计算史上，这类早期便携设备确立了个人随身计算的硬件雏形，为随后笔记本电脑的普及奠定了结构基础。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;早期计算机：Amstrad CPC 464 (Keyboard Computer)&lt;/h3&gt;
+&lt;p class="meta"&gt;1984 · computing&lt;/p&gt;
+&lt;p&gt;1984年，英国艾姆斯特莱德公司推出CPC 464家用计算机。机身将主机与键盘合二为一，右侧直接内嵌磁带机，用于读写程序。其内部搭载Z80A处理器与64KB内存，开机即可运行Locomotive BASIC。与当时依赖家用电视机的竞品不同，它标配专属显示器并由其供电，以开箱即用的完整形态降低了使用门槛，推动了八十年代欧洲家庭计算的普及。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;早期计算机：FDS Computer keyboard and mains adapter&lt;/h3&gt;
+&lt;p class="meta"&gt;1982-1992 · computing&lt;/p&gt;
+&lt;p&gt;这组1982至1992年间的FDS计算机键盘与电源适配器，现藏于英国科学博物馆集团。在个人计算机普及的十年间，它们构成了人机交互与能源供给的基础单元。键盘将物理按压转化为数字信号，电源适配器则将市电转换为稳定的低压直流电，保障系统运转。这种独立的模块化设计，见证了计算设备从机房步入日常桌面的过渡，也确立了早期桌面计算的标准硬件格局。&lt;/p&gt;
+&lt;/article&gt;</content:encoded>
+      <itunes:author>赛博博物馆</itunes:author>
+      <itunes:summary>本期主题：便携电子与个人计算黎明（共 6 件馆藏）</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/weekly-2026-W50.mp3" length="4271948" type="audio/mpeg" />
+    </item>
     <item>
       <title>每日馆藏档案 · 2026-12-08</title>
       <link>https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-08.html</link>
       <guid isPermaLink="true">https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-08.html</guid>
-      <pubDate>Tue, 08 Dec 2026 22:47:25 +0800</pubDate>
+      <pubDate>Tue, 08 Dec 2026 23:00:05 +0800</pubDate>
       <category>每日馆藏</category>
-      <description>今日收录：英国科学博物馆计算器物：Ferranti gyroscope holder、英国科学博物馆计算器物：Geometric Gyroscope and accessories by Newton &amp; Co.、古代金属工艺：Brass framed octant fitted with bubble artificial horizon and carr</description>
+      <description>今日收录：英国科学博物馆计算器物：Ferranti type FC76EXP gyroscope、古代金属工艺：Brass sextant with pendulum artificial horizon.、英国科学博物馆计算器物：Pocket altimeter</description>
       <content:encoded>&lt;article class="exhibit-card"&gt;
-&lt;h3&gt;英国科学博物馆计算器物：Ferranti gyroscope holder&lt;/h3&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Ferranti type FC76EXP gyroscope&lt;/h3&gt;
 &lt;p class="meta"&gt;1880 · aerospace&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://coimages.sciencemuseumgroup.org.uk/210/781/large_thumbnail_cd0446_004_081107_1996_10_193_ferranti_1c_gyroscope_holder.jpg" alt="英国科学博物馆计算器物：Ferranti gyroscope holder" loading="lazy"&gt;&lt;/p&gt;
-&lt;p&gt;这件制于 1880 年的费兰蒂陀螺仪支架，现藏于英国科学博物馆集团。十九世纪末，精密机械正经历向自动化过渡的时期。作为陀螺仪的支撑结构，该支架通过精密的机械框架设计，使旋转的转子能够抵抗外部扰动，维持稳定的空间指向。在航空技术尚未成型的年代，这类基础惯性器件的探索，为日后飞行器的姿态控制、惯性导航以及机载模拟计算系统奠定了工程基础。&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8409668-805f9ffeac93.jpg" alt="英国科学博物馆计算器物：Ferranti type FC76EXP gyroscope" loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;眼前这件展品是英国科学博物馆集团收录的 Ferranti FC76EXP 型陀螺仪，档案纪年为 1880 年。作为航空航天领域的关键精密仪器，陀螺仪利用高速旋转转子的角动量守恒原理，在三维空间中建立起稳定的方向基准。在早期飞行器控制与惯性导航系统的演进中，此类机械传感装置承担了姿态感知与物理计算的基础职能，为后续自动飞行控制与数字航电系统的发展提供了可靠的物理参照。&lt;/p&gt;
 &lt;/article&gt;
 &lt;article class="exhibit-card"&gt;
-&lt;h3&gt;英国科学博物馆计算器物：Geometric Gyroscope and accessories by Newton &amp;amp; Co.&lt;/h3&gt;
-&lt;p class="meta"&gt;1850-1860 · aerospace&lt;/p&gt;
-&lt;p&gt;&lt;img src="http://192.168.9.130:8781/images/smg-co416131.jpg" alt="英国科学博物馆计算器物：Geometric Gyroscope and accessories by Newton &amp;amp; Co." loading="lazy"&gt;&lt;/p&gt;
-&lt;p&gt;这件制于 1850 至 1860 年间的几何陀螺仪及配件，出自伦敦仪器商牛顿公司，现藏于英国科学博物馆集团。十九世纪中叶，旋转力学是物理学演示的重要课题。该器物由金属飞轮、万向支架与配重组件构成，用以直观呈现角动量守恒与进动效应。在动力飞行诞生前，这类仪器将抽象的力学定律转化为可观测的物理现象，其蕴含的惯性参考原理，日后也成为航空航天姿态控制与导航系统的基石。&lt;/p&gt;
+&lt;h3&gt;古代金属工艺：Brass sextant with pendulum artificial horizon.&lt;/h3&gt;
+&lt;p class="meta"&gt;1835-1845 · aerospace&lt;/p&gt;
+&lt;p&gt;收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Brass sextant with pendulum artificial horizon.」（1835-1845），呈现近代科学与航空航天领域的关键演进。&lt;/p&gt;
 &lt;/article&gt;
 &lt;article class="exhibit-card"&gt;
-&lt;h3&gt;古代金属工艺：Brass framed octant fitted with bubble artificial horizon and carrying case&lt;/h3&gt;
-&lt;p class="meta"&gt;1790-1799 · aerospace&lt;/p&gt;
-&lt;p&gt;&lt;img src="http://192.168.9.130:8781/images/smg-co55555.jpg" alt="古代金属工艺：Brass framed octant fitted with bubble artificial horizon and carrying case" loading="lazy"&gt;&lt;/p&gt;
-&lt;p&gt;这件制作于1790年代的黄铜框架八分仪，收录自英国科学博物馆集团。八分仪利用光学反射与机械刻度弧，将天体高度角转化为导航坐标，是近代精密的模拟计算仪器。该藏品加装了气泡人工地平仪并配有便携箱。在自然海平线不可见的情况下，气泡水准器能提供稳定的水平基准。这一设计突破了传统航海仪器的环境限制，其精密金属工艺与几何测量逻辑，为日后航空航天导航仪器的发展提供了关键的机械原型。&lt;/p&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Pocket altimeter&lt;/h3&gt;
+&lt;p class="meta"&gt;1850-1900 · aerospace&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co52716-c4621e51db61.jpg" alt="英国科学博物馆计算器物：Pocket altimeter" loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Pocket altimeter」（1850-1900），呈现近代航空航天的关键演进。&lt;/p&gt;
 &lt;/article&gt;</content:encoded>
-      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/exhibits-2026-12-08.wav" length="8122160" type="audio/wav" />
+      <itunes:author>赛博博物馆</itunes:author>
+      <itunes:summary>今日收录：英国科学博物馆计算器物：Ferranti type FC76EXP gyroscope、古代金属工艺：Brass sextant with pendulum artificial horizon.、英国科学博物馆计算器物：Pocket altimeter</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/exhibits-2026-12-08.mp3" length="1243628" type="audio/mpeg" />
     </item>
     <item>
       <title>馆藏与 GitHub 同步日志 · 2026-12-08</title>
