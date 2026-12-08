@@ -5,7 +5,7 @@
     <link>https://covid-19godie.github.io/cyber-museum-rss</link>
     <description>每周专题策展长文与博物馆讲解员语音导览</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:09:09 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:21:28 +0800</lastBuildDate>
     <itunes:author>赛博博物馆</itunes:author>
     <itunes:summary>每周专题策展长文与博物馆讲解员语音导览</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -56,7 +56,7 @@
       <itunes:author>赛博博物馆</itunes:author>
       <itunes:summary>本期主题：便携电子与个人计算黎明（共 6 件馆藏）</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/weekly-2026-W50.mp3" length="4271948" type="audio/mpeg" />
+      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/weekly-2026-W50.mp3" length="2136044" type="audio/mpeg" />
     </item>
   </channel>
 </rss>

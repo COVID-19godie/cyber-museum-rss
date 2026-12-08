@@ -5,7 +5,7 @@
     <link>https://covid-19godie.github.io/cyber-museum-rss</link>
     <description>每日精选去重馆藏档案</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:09:09 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:21:28 +0800</lastBuildDate>
     <itunes:author>赛博博物馆</itunes:author>
     <itunes:summary>每日精选去重馆藏档案</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -38,7 +38,7 @@
       <itunes:author>赛博博物馆</itunes:author>
       <itunes:summary>今日收录：英国科学博物馆计算器物：Ferranti type FC76EXP gyroscope、古代金属工艺：Brass sextant with pendulum artificial horizon.、英国科学博物馆计算器物：Pocket altimeter</itunes:summary>
       <itunes:explicit>false</itunes:explicit>
-      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/exhibits-2026-12-08.mp3" length="1243628" type="audio/mpeg" />
+      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/exhibits-2026-12-08.mp3" length="621884" type="audio/mpeg" />
     </item>
   </channel>
 </rss>
