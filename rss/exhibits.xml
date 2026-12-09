@@ -5,12 +5,41 @@
     <link>https://covid-19godie.github.io/cyber-museum-rss</link>
     <description>每日精选去重馆藏档案</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:27:35 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:54:34 +0800</lastBuildDate>
     <itunes:author>赛博博物馆</itunes:author>
     <itunes:summary>每日精选去重馆藏档案</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
     <atom:link href="https://covid-19godie.github.io/cyber-museum-rss/rss/exhibits.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日馆藏档案 · 2026-12-09</title>
+      <link>https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-09.html</link>
+      <guid isPermaLink="true">https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 13:51:12 +0800</pubDate>
+      <category>每日馆藏</category>
+      <description>今日收录：英国科学博物馆计算器物：Ferranti gyroscope、英国科学博物馆计算器物：Gyroscope with accessories for experiments.、英国科学博物馆计算器物：Ferranti gyroscope parts</description>
+      <content:encoded>&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Ferranti gyroscope&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 · aerospace&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8410082-33602e2a1de0.jpg" alt="英国科学博物馆计算器物：Ferranti gyroscope" loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;展品为1880年由费兰蒂公司制造的机械陀螺仪，现藏于英国科学博物馆。装置依赖高速旋转转子的角动量守恒特性，构建出不受外界力矩干扰的方向基准。在19世纪末电气与航空技术萌芽的交界点，它将惯性力学原理转化为可测量的物理实体。作为早期姿态感知硬件，该器件为后续航空惯性导航与自动控制系统的演进奠定了工程基础。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Gyroscope with accessories for experiments.&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 or before · aerospace&lt;/p&gt;
+&lt;p&gt;编号1881-70的实验陀螺仪及配件制造于1880年或更早，现藏于英国科学博物馆。该展品由精密金属转子、万向支架与可替换的实验构件组成，用于演示角动量守恒与进动现象。在十九世纪末，此类仪器是将经典力学原理转化为精密测量工具的物理载体。它所验证的旋转稳定性，随后演变为航空姿态控制、惯性导航以及早期模拟计算系统中关键的传感与反馈结构。&lt;/p&gt;
+&lt;/article&gt;
+&lt;article class="exhibit-card"&gt;
+&lt;h3&gt;英国科学博物馆计算器物：Ferranti gyroscope parts&lt;/h3&gt;
+&lt;p class="meta"&gt;1880 · aerospace&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8409669-8209d9adc4bf.jpg" alt="英国科学博物馆计算器物：Ferranti gyroscope parts" loading="lazy"&gt;&lt;/p&gt;
+&lt;p&gt;这组费兰蒂陀螺仪部件现藏于英国科学博物馆集团，馆藏号 Y1996.10.337，年代标定为 1880 年。陀螺仪利用高速旋转转子的角动量守恒特性，在空间中建立稳定的方向基准。从结构上看，这类精密机械&lt;/p&gt;
+&lt;/article&gt;</content:encoded>
+      <itunes:author>赛博博物馆</itunes:author>
+      <itunes:summary>今日收录：英国科学博物馆计算器物：Ferranti gyroscope、英国科学博物馆计算器物：Gyroscope with accessories for experiments.、英国科学博物馆计算器物：Ferranti gyroscope parts</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/exhibits-2026-12-09.mp3" length="783164" type="audio/mpeg" />
+    </item>
     <item>
       <title>每日馆藏档案 · 2026-12-08</title>
       <link>https://covid-19godie.github.io/cyber-museum-rss/posts/exhibits-2026-12-08.html</link>

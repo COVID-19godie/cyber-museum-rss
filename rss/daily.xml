@@ -1,15 +1,128 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtd/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtd/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>赛博博物馆 · 每日报道与策展</title>
     <link>https://covid-19godie.github.io/cyber-museum-rss</link>
     <description>深度报道与专题策展导览</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:27:35 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:54:34 +0800</lastBuildDate>
     <itunes:author>赛博博物馆</itunes:author>
     <itunes:summary>深度报道与专题策展导览</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology" />
     <atom:link href="https://covid-19godie.github.io/cyber-museum-rss/rss/daily.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日馆藏深读 · 英国科学博物馆计算器物：Ferranti gyroscope</title>
+      <link>https://covid-19godie.github.io/cyber-museum-rss/posts/report-2026-12-09-deep-dive.html</link>
+      <guid isPermaLink="true">https://covid-19godie.github.io/cyber-museum-rss/posts/report-2026-12-09-deep-dive.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0800</pubDate>
+      <category>每日报道</category>
+      <description>每日馆藏深读 · 英国科学博物馆计算器物：Ferranti gyroscope
+
+ 日期：2026-12-09
+
+英国科学博物馆计算器物：Ferranti gyroscopehttps://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8410082-33602e2a1d</description>
+      <content:encoded>&lt;h1&gt;每日馆藏深读 · 英国科学博物馆计算器物：Ferranti gyroscope&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;日期：2026-12-09&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;img alt="英国科学博物馆计算器物：Ferranti gyroscope" src="https://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8410082-33602e2a1de0.jpg" /&gt;&lt;br /&gt;
+&lt;img alt="英国科学博物馆计算器物：Ferranti gyroscope parts" src="https://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8409669-8209d9adc4bf.jpg" /&gt;&lt;/p&gt;
+&lt;h1&gt;每日馆藏深读：1880年的角动量先声——英国科学博物馆藏费兰蒂陀螺仪与实验套件考&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;研究日期&lt;/strong&gt;：2026-12-09&lt;br /&gt;
+&lt;strong&gt;核心馆藏&lt;/strong&gt;：英国科学博物馆集团（Science Museum Group）航空航天与飞行系统（&lt;code&gt;avionics-flight-systems&lt;/code&gt;）展区  &lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt;一、今日研究主题与时代坐标&lt;/h2&gt;
+&lt;p&gt;在现代航空电子与惯性导航系统中，陀螺仪是感知载体姿态、角速率与航向的核心传感单元。然而，若将时间指针拨回1880年，莱特兄弟的“飞行者一号”尚未升空，现代意义上的航空工业也远未成型。今日我们所审视的三件英国科学博物馆集团（Science Museum Group UK）馆藏器物——编号分别为 &lt;code&gt;smg-co8410082&lt;/code&gt; 的费兰蒂陀螺仪（Ferranti gyroscope）、&lt;code&gt;smg-co8409669&lt;/code&gt; 的费兰蒂陀螺仪部件（Ferranti gyroscope parts）以及 &lt;code&gt;smg-co59158&lt;/code&gt; 的带实验附件的陀螺仪（Gyroscope with accessories for experiments.），均定年于1880年或更早。&lt;/p&gt;
+&lt;p&gt;19世纪下半叶是经典力学从理论推演走向精密仪器制造的关键时期。自1852年法国物理学家莱昂·傅科（Léon Foucault）正式命名“陀螺仪”（Gyroscope）并利用其定轴性验证地球自转以来，这种高速旋转的刚体便迅速从科学沙龙的演示工具，转化为维多利亚时代实验室与工程界探索空间定向的物理基准。尽管1880年的陀螺仪尚未接入机载飞控计算机，也无法通过电信号输出姿态数据，但它们在机械加工精度、万向节（Gimbal）平衡结构以及转子动平衡方面所积累的工程经验，构成了日后航空仪表与惯性制导系统的底层物理坐标。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt;二、核心器物原始档案拆解&lt;/h2&gt;
+&lt;p&gt;本次深读的三件馆藏均归属于英国科学博物馆的 &lt;code&gt;avionics-flight-systems&lt;/code&gt;（航空电子与飞行系统）分区，尽管它们诞生于动力飞行之前，但策展分类清晰地指明了其在航空航天技术谱系中的源头地位。&lt;/p&gt;
+&lt;p&gt;首先来看核心整机样本 &lt;code&gt;smg-co8410082&lt;/code&gt;：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;原始档案摘录（样本 1）&lt;/strong&gt;：&lt;br /&gt;
+展品名称：Ferranti gyroscope（费兰蒂陀螺仪）&lt;br /&gt;
+年份：1880 | 分支：aerospace | 形式：image&lt;br /&gt;
+馆藏号（callNumber）：&lt;code&gt;Y1996.10.760&lt;/code&gt; | 馆藏编号（exhibit_id）：&lt;code&gt;smg-co8410082&lt;/code&gt;&lt;br /&gt;
+官方档案页：&lt;code&gt;https://collection.sciencemuseumgroup.org.uk/objects/co8410082/ferranti-gyroscope&lt;/code&gt;&lt;br /&gt;
+档案正文：收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Ferranti gyroscope」（1880），呈现近代航空航天的关键演进。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;与整机形成直接互文的是编号为 &lt;code&gt;smg-co8409669&lt;/code&gt; 的拆解部件样本：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;原始档案摘录（样本 3）&lt;/strong&gt;：&lt;br /&gt;
+展品名称：Ferranti gyroscope parts（费兰蒂陀螺仪部件）&lt;br /&gt;
+年份：1880 | 分支：aerospace | 形式：image&lt;br /&gt;
+馆藏号（callNumber）：&lt;code&gt;Y1996.10.337&lt;/code&gt; | 馆藏编号（exhibit_id）：&lt;code&gt;smg-co8409669&lt;/code&gt;&lt;br /&gt;
+官方档案页：&lt;code&gt;https://collection.sciencemuseumgroup.org.uk/objects/co8409669/ferranti-gyroscope-parts&lt;/code&gt;&lt;br /&gt;
+档案正文：收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Ferranti gyroscope parts」（1880），呈现近代航空航天的关键演进。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;从馆藏号 &lt;code&gt;Y1996.10.760&lt;/code&gt; 与 &lt;code&gt;Y1996.10.337&lt;/code&gt; 的前缀可以推断，这两件器物同属于1996年入藏的一批费兰蒂（Ferranti）历史档案与实物遗存。费兰蒂公司日后成为英国航空电子与惯性导航领域的重要承包商，而这组定年于1880年的陀螺仪及其散件，记录了早期机械陀螺仪在转子、轴承座与外框结构上的原始形态。拆解部件的存在，为研究者提供了观察内部轴颈配合与配重调节细节的窗口，说明当时已存在针对陀螺仪局部磨损件进行替换与维护的工程需求。&lt;/p&gt;
+&lt;p&gt;第三件样本 &lt;code&gt;smg-co59158&lt;/code&gt; 则将视角转向了实验室教学与基础物理验证：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;原始档案摘录（样本 2）&lt;/strong&gt;：&lt;br /&gt;
+展品名称：Gyroscope with accessories for experiments.（带实验附件的陀螺仪）&lt;br /&gt;
+年份：1880 or before | 分支：aerospace | 形式：card&lt;br /&gt;
+馆藏号（callNumber）：&lt;code&gt;1881-70&lt;/code&gt; | 馆藏编号（exhibit_id）：&lt;code&gt;smg-co59158&lt;/code&gt;&lt;br /&gt;
+官方档案页：&lt;code&gt;https://collection.sciencemuseumgroup.org.uk/objects/co59158/gyroscope-with-accessories-for-experiments&lt;/code&gt;&lt;br /&gt;
+档案正文：收录自英国科学博物馆集团（Science Museum Group）开放馆藏的「Gyroscope with accessories for experiments.」（1880 or before），呈现近代航空航天的关键演进。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;该器物的馆藏号 &lt;code&gt;1881-70&lt;/code&gt; 表明其于1881年即被科学博物馆的前身机构正式收录，制造年代不晚于1880年。与单纯的工业原型不同，“带有实验附件”意味着它配备了用于演示进动（Precession）、章动（Nutation）以及力矩平衡的附加砝码、支点或牵引绳索，是19世纪末物理学家与工程师直观理解刚体角动量守恒定律的实体教具。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2&gt;三、跨馆藏与开源复现对照&lt;/h2&gt;
+&lt;p&gt;将上述三件同源馆藏置于同一技术坐标系下进行横向比对，可以清晰地勾勒出1880年前后陀螺仪从“物理实验装置”向“工程专用部件”过渡的早期形态。需要指出的是，本批次原始档案中并未附带任何 GitHub 开源硬件或软件复现仓库链接。在缺乏直接开源代码线索的情况下，当代研究者若要对这类19世纪机械陀螺仪进行数字化复现，通常需借助开源刚体动力学仿真引擎（如基于 Python 或 Modelica 的欧拉动力学方程数值积分）与参数化 CAD 建模。然而，纯数字仿真往往难以精确还原1880年代黄铜与钢材加工中的微观偏心误差，以及早期滑动轴承或滚珠轴承在低润滑条件下的非线性摩擦力矩，这构成了开源数字孪生复现的主要技术局限。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="text-align: left;"&gt;器物/参考基准&lt;/th&gt;
+&lt;th style="text-align: left;"&gt;年代&lt;/th&gt;
+&lt;th style="text-align: left;"&gt;核心架构/介质&lt;/th&gt;
+&lt;th style="text-align: left;"&gt;馆藏机构/来源&lt;/th&gt;
+&lt;th style="text-align: left;"&gt;技术演进节点&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left;"&gt;&lt;strong&gt;带实验附件的陀螺仪&lt;/strong&gt; (&lt;code&gt;smg-co59158&lt;/code&gt;)&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;1880年或更早&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;机械转子、万向支架、实验配重附件（金属）&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;英国科学博物馆集团 (&lt;code&gt;1881-70&lt;/code&gt;)&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;经典力学教学与进动/定轴性基础验证&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left;"&gt;&lt;strong&gt;费兰蒂陀螺仪&lt;/strong&gt; (&lt;code&gt;smg-co8410082&lt;/code&gt;)&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;1880年&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;独立机械陀螺整机结构（金属）&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;英国科学博物馆集团 (&lt;code&gt;Y1996.10.760&lt;/code&gt;)&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;从通用实验教具向特定工程原型演进&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left;"&gt;&lt;strong&gt;费兰蒂陀螺仪部件&lt;/strong&gt; (&lt;code&gt;smg-co8409669&lt;/code&gt;)&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;1880年&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;拆解态转子、轴系与框架散件（金属）&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;英国科学博物馆集团 (&lt;code&gt;Y1996.10.337&lt;/code&gt;)&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;体现早期精密仪器的模块化维护与装配工艺&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td style="text-align: left;"&gt;&lt;strong&gt;数字动力学开源仿真&lt;/strong&gt;（对照基准）&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;当代&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;欧拉旋转方程数值解 / 刚体 CAD 模型&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;通用开源力学仿真框架（本批档案无直接仓库）&lt;/td&gt;
+&lt;td style="text-align: left;"&gt;理论角动量无损模拟，但受限于历史摩擦参数缺失&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr /&gt;
+&lt;h2&gt;四、技术局限与当代回响&lt;/h2&gt;
+&lt;p&gt;以现代航空电子学的标准审视，1880年的机械陀螺仪存在显著的物理与工程局限。首先是动力源的缺失：在微型高速电动机尚未普及的年代，这类陀螺仪大多依赖人工拉绳或发条机构进行初始加速，转子转速无法长期维持恒定，随着空气阻力与机械摩擦的消耗，其定轴性会在数分钟内迅速衰减。其次是传感接口的空白：它们能够通过机械框架的偏转来“保持”或“指示”方向，却无法将这种角位移实时转化为电信号，因而无法与自动舵或伺服机构形成闭环控制。&lt;/p&gt;
+&lt;p&gt;尽管如此，这些沉睡在英国科学博物馆档案库中的黄铜与钢铁部件，依然在当代航空航天技术中激荡着深远的回响。从1880年的机械转子，到20世纪中叶用于洲际导弹与民航客机的气浮/液浮机械陀螺，再到当代广泛部署于无人机、智能手机与航天器中的环形激光陀螺仪（RLG）、光纤陀螺仪（FOG）以及微机电系统（MEMS）陀螺仪，其物理载体经历了从宏观机械惯性到光学萨格奈克效应、再到微观硅谐振结构的彻底重塑。然而，无论介质如何迭代，人类对三维空间中角动量基准的精确测量需求，始终与1880年那套带着实验附件旋转起来的金属圆盘一脉相承。&lt;/p&gt;</content:encoded>
+      <itunes:author>赛博博物馆</itunes:author>
+      <itunes:summary>每日馆藏深读 · 英国科学博物馆计算器物：Ferranti gyroscope
+
+ 日期：2026-12-09
+
+英国科学博物馆计算器物：Ferranti gyroscopehttps://covid-19godie.github.io/cyber-museum-rss/assets/images/qwen-smg-co8410082-33602e2a1d</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://covid-19godie.github.io/cyber-museum-rss/assets/audio/daily-2026-12-09.mp3" length="4002284" type="audio/mpeg" />
+    </item>
   </channel>
 </rss>
